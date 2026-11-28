@@ -1,0 +1,21 @@
+SUPPORT POLICY - ACME DEVICES (fictional training data)
+
+Warranty
+Every ACME printer and keyboard includes a 12-month standard warranty from the purchase date.
+An extended warranty of 24 additional months is available only for printers bought directly from ACME.
+To review warranty eligibility, support must verify the purchase date, the serial number and the product model.
+
+Escalation
+A customer may request escalation if a ticket is unresolved after 5 business days.
+Escalated tickets are assigned to a senior support engineer within 1 business day.
+Agents must acknowledge the customer's frustration before collecting ticket details.
+
+Printer troubleshooting
+For printer connectivity issues: check power, restart the printer, confirm it is on the same Wi-Fi network, then reinstall the driver.
+If the problem returns after a previous fix, reopen the existing ticket instead of creating a new one.
+
+Keyboard troubleshooting
+For unresponsive wireless keyboards: replace batteries, re-pair the USB receiver, and test on another computer.
+
+Refunds
+Refunds are possible within 30 days of purchase if the product is returned in original packaging.

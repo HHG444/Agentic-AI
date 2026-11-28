@@ -1,0 +1,5 @@
+ticket_id,customer,product,issue,status,days_open
+T-1001,Max,Printer P200,Wi-Fi connection drops,open,6
+T-1002,Priya,Keyboard K10,Keys not responding,resolved,0
+T-1003,Max,Keyboard K10,Receiver not detected,open,2
+T-1004,Lena,Printer P300,Paper jam error,in_progress,3
